@@ -2,3 +2,5 @@ TUBBY V1.0 — Nights at the Tubby Dome
 Cave Tubby by sembranojohntyrese, CC BY 4.0. Yeti Tubby by Jazba, CC BY-NC 4.0 (additional permission reported by developer). Both models have adapted materials.
 Cave-rock.jpg: resized and compressed base-color texture adapted from Free Underground Cave – Subterranean Study by TRYFIELD, CC BY 4.0. Source: https://sketchfab.com/3d-models/free-underground-cave-subterranean-study-b2fc11dc827a4214b1490a5c16cc2713 ; author: https://sketchfab.com/tryfield ; license: https://creativecommons.org/licenses/by/4.0/ . Maze geometry is original procedural geometry, not the full source GLB.
 Sound samples supplied by developer; distribution rights not independently verified. Noncommercial fan prototype. Full credits in HTML launch screen.
+
+V1.0.1: Po face atlas redrawn for the original UV layout (non-graphic); cave exterior procedural rock shell. Angel adapted from existing credited character assets.
