@@ -10,3 +10,5 @@ Slendytubbies 2 Newborn Rig by NO DONT EAT ME CASEOH (Ferris wheel), CC BY 4.0. 
 Newborn audio: higher-pitched adaptation of previously supplied Po sound; verify distribution rights before public release. Po facial overlay is an original non-graphic reconstruction, attached to the head bone.
 
 V1.2: Satellite Station Slendytubbies 3 — goofyahhmofo6, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); cropped ground-level wing, reduced textures, batched geometry and simplified collision; permission reported by developer. Original splash vector and original shop dialogue synthesized for this build.
+
+V1.3 Restaurant model: Katydid (https://sketchfab.com/Katydid.), 'Mcdonald restaurant', https://sketchfab.com/3d-models/mcdonald-restaurant-f2820c06096d4f4196648551114f4c74, CC BY-NC 4.0 https://creativecommons.org/licenses/by-nc/4.0/. Developer reports additional creator permission; retain noncommercial use unless permission expressly covers commercial release. Adaptations: resized textures, scaled/placed scene, generated collision/nav, original parody signage. Mascot, food items and generated audio are original procedural assets.
