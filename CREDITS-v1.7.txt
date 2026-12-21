@@ -1,0 +1,9 @@
+TUBBY V1.7 — WEATHER & FISHING / Angel Studios
+Unofficial, noncommercial fan-game prototype. Retain existing game credits and licenses.
+New user-supplied model: (Slendytubbies III) Dipsy Lake — Chocolate_studio228
+https://sketchfab.com/Chocolate_studio228
+https://sketchfab.com/3d-models/slendytubbies-iii-dipsy-lake-bc37b81308594ed2a214e4689aacce5a
+Creative Commons Attribution 4.0: https://creativecommons.org/licenses/by/4.0/
+Original GLB preserved; size, facing, emergence/dive motion and behavior adapted in code. Creator permission was reported by developer. Underlying character rights are separate from the model license.
+New swamp, weather/fishing interactions, rods, fish, environmental sounds and splashes: procedural original game assets.
+Previous V1.6 models and all other credits remain unchanged; keep the previous credit files.

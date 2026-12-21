@@ -1,0 +1,15 @@
+TUBBY V1.7 — Weather & Fishing
+PATCH: Install over V1.6. Extract and upload the three files to the same GitHub repository root as index.html. Do not delete any older game assets.
+- index.html (replace)
+- lake-dipsy.glb (new)
+- CREDITS-v1.7.txt (new)
+
+Gameplay:
+- Swamp east/right of the military base, permanent local rain. Rod bucket on the western bank. The lake is shallow and walkable in this build.
+- Take a free fishing rod using the trigger/USE near its bucket. In VR, trigger to arm a cast, then gently move it toward the lake, or use trigger again. On mobile, use CAST. Wait for a bite, then turn your other hand near the reel or hold the trigger/REEL. Sell caught fish at the dock market.
+- Red 750 TC, orange 1000 TC, blue 1250 TC. A 6% roll can instead raise Lake Dipsy when he is hidden.
+- Lake Dipsy emerges at night, or at the cast location during an unusual catch; returns and dives at dawn.
+- Weather randomly chosen at each six-minute day (clear, rain, snow, or drought), never multiple global weather conditions. Rain enables outdoor regional monsters to roam; snow enables Yeti roaming with +50% movement speed; drought adds ruins and fog and allows Po/Laa-Laa to roam. Monsters return to their home regions when the event ends. Swamp local rain is independent; the dome, basketball court, and separate game modes remain protected from weather roaming.
+- Ron's expanded dialogue, larger forward-facing Noo-Noo, and substantially larger Zebra shoes.
+- V1.7 lobby protocol: all players need the same update. Existing local save retained.
+- Core test: JavaScript syntax plus mock DOM/renderer with real Three.js passed cast/bite/reel, fish selling, rare catch, day transition, weather state, shared snapshot, safe court and V1.6 regression checks. Real headset, external asset rendering and live PeerJS multiplayer remain to be verified after deployment.
