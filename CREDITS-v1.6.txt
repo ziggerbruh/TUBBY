@@ -1,0 +1,18 @@
+TUBBY V1.6 — THE LIVING WORLD / Angel Studios
+Unofficial, noncommercial fan-game prototype. Retain the earlier game credits and licenses.
+User-supplied new assets (original GLB data preserved; placement, size, poses and interaction adapted in code):
+Slendytubbies - Tinky Winky — Dani (https://sketchfab.com/Dani_.-.)
+https://sketchfab.com/3d-models/slendytubbies-tinky-winky-c347283390584ff3b2a84ac5bcb73df4
+Creative Commons Attribution 4.0: https://creativecommons.org/licenses/by/4.0/
+Slendytubbies Ø - Noo Noo — MG Rips (https://sketchfab.com/MG_GameRips)
+https://sketchfab.com/3d-models/slendytubbies-noo-noo-7ee03ef5698d44d99e70fb1a06b6be2a
+Creative Commons Attribution-NonCommercial 4.0: https://creativecommons.org/licenses/by-nc/4.0/
+Adidas Yeezy Boost 350 V2 Zebra — elaughli (https://sketchfab.com/elaughli)
+https://sketchfab.com/3d-models/adidas-yeezy-boost-350-v2-zebra-d96c37aef32e4c6c964f2ea025801020
+Creative Commons Attribution 4.0: https://creativecommons.org/licenses/by/4.0/
+Restaurant (previous patch, unchanged GLB) — Katydid
+https://sketchfab.com/3d-models/mcdonald-restaurant-f2820c06096d4f4196648551114f4c74
+Creative Commons Attribution-NonCommercial 4.0 (additional permission reported previously by developer).
+Classic scream — supplied by developer; original creator and license not verified.
+Door, vacuum, contact and basketball effects are procedural; gameplay, shop and court geometry original.
+Third-party model license metadata is not a guarantee of rights to underlying characters, brands, or audio. Verify distribution rights before releasing publicly.
