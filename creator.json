@@ -1,1 +1,14 @@
-{"version":1,"creatorId":"TBY-4BA92B541DB33D12A7357C20","publicKey":null}
+{
+  "version": 1,
+  "creatorId": "TBY-4BA92B541DB33D12A7357C20",
+  "publicKey": {
+    "kty": "EC",
+    "crv": "P-256",
+    "x": "Fch1TaZjc-Ma985MyrVAh13KDrpecsOaRYczCMNVK7o",
+    "y": "zwfHSzqH9uUQ2P-perVD-qek9UKWARyCpfQoAFsSSeU",
+    "ext": true,
+    "key_ops": [
+      "verify"
+    ]
+  }
+}
