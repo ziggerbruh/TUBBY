@@ -1,0 +1,91 @@
+TUBBY v4.1.1 — COMPLETE BATTLE ROYALE
+Creator-supplied 3D source models (all CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Chainsaw "Pioneer" — IlyaMir (https://sketchfab.com/IlyaMir)
+https://sketchfab.com/3d-models/chainsaw-pioneer-ace82efa2c164ec3a152c5ac1cfbaec5
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+Adaptation: nonfunctional static toy shell, simplified geometry, texture removal, exaggerated toy proportions, new colors and energy cap.
+
+Hunting Rifle - Fortnite (PBR) — Wicked_Vixx (https://sketchfab.com/tylukex)
+https://sketchfab.com/3d-models/hunting-rifle-fortnite-pbr-2d6cb620d5a8478b9ac83782d1319d47
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+Adaptation: nonfunctional static toy shell, simplified geometry, texture removal, exaggerated toy proportions, new colors and energy cap.
+
+low-poly ASM Val — D_U (https://sketchfab.com/DU1701)
+https://sketchfab.com/3d-models/low-poly-asm-val-f9a91b690a504b4f8f0028b3eed6aad4
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+Adaptation: nonfunctional static toy shell, simplified geometry, texture removal, exaggerated toy proportions, new colors and energy cap.
+
+Low-Poly Ithaca M37 — TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-ithaca-m37-74da1e6054cc40e3b61bed4b4d8eef61
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+Adaptation: nonfunctional static toy shell, simplified geometry, texture removal, exaggerated toy proportions, new colors and energy cap.
+
+low-poly MK18 SA-ASR — D_U (https://sketchfab.com/DU1701)
+https://sketchfab.com/3d-models/low-poly-mk18-sa-asr-24c1b13dc9654144978e9229af882d54
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+Adaptation: nonfunctional static toy shell, simplified geometry, texture removal, exaggerated toy proportions, new colors and energy cap.
+
+Low-Poly Model 1006 — TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-model-1006-e093d78237c944b7a022320799495fed
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+Adaptation: nonfunctional static toy shell, simplified geometry, texture removal, exaggerated toy proportions, new colors and energy cap.
+
+Low-Poly Model 39 "Hushpuppy" — TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-model-39-hushpuppy-25d7f7a9bac14b76a03a4f945b4ec1e8
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+Adaptation: nonfunctional static toy shell, simplified geometry, texture removal, exaggerated toy proportions, new colors and energy cap.
+
+Low-Poly SPAS-12 — TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-spas-12-c95154ea2348443e9195250a6ad122cb
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+Adaptation: nonfunctional static toy shell, simplified geometry, texture removal, exaggerated toy proportions, new colors and energy cap.
+
+Low-Poly Super Redhawk — TastyTony (https://sketchfab.com/TastyTony)
+https://sketchfab.com/3d-models/low-poly-super-redhawk-e7233c7b366f45619aeb73a3db2f207f
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+Adaptation: nonfunctional static toy shell, simplified geometry, texture removal, exaggerated toy proportions, new colors and energy cap.
+
+MAC-10 SMG - Low Poly Retro Weapon Prop — Vlaxled (https://sketchfab.com/Vo_plex)
+https://sketchfab.com/3d-models/mac-10-smg-low-poly-retro-weapon-prop-033b41ffd36746ecacd6c90a44088bde
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+Adaptation: nonfunctional static toy shell, simplified geometry, texture removal, exaggerated toy proportions, new colors and energy cap.
+
+Tubby Custard — ueheua (https://sketchfab.com/ueheua)
+https://sketchfab.com/3d-models/tubby-custard-12ef64dc085745669ca87a06c20d8db1
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+Adaptation: original food geometry, normalized placement.
+
+Tubby Toast — ueheua (https://sketchfab.com/ueheua)
+https://sketchfab.com/3d-models/tubby-toast-6101f755f97a4d1ca76e4d8ee7421936
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+Adaptation: original food geometry, normalized placement.
+
+XM556 minigun — Barnacle_Buddy (https://sketchfab.com/Barnacle_Buddy)
+https://sketchfab.com/3d-models/xm556-minigun-bdd8420908974f8ab92101bcc47e2e93
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+Adaptation: nonfunctional static toy shell, simplified geometry, texture removal, exaggerated toy proportions, new colors and energy cap.
+
+Sound effects: user-supplied nom-nom-nom_gPJiWn4.mp3 and tasty-planet-gray-goo-yum-yum.mp3; original creators not supplied.
+Original TUBBY arena map, UI and arcade effects. Prior credits retained in original files.
+
+Balance notes: earlier common values retained from the planning record; incomplete rarity progressions interpolated for game balance. Yellow bonus tags use a non-anatomical random game bonus. Other updates: 28 random chests (5 rare), 250 TC reward per winning teammate, same saved progress and a new version room namespace.
+
+TUBBY v4.1.2 — Sandbox & Survival update
+Reuses the same 11 stylized nonfunctional arcade toy shells from v4.1.1. Common-tier arcade values and unlimited energy in Sandbox and Survival; Sandbox free equipment; Survival supply-station prices are new game-balance choices. Survival starts with a Sidearm in right hand only. Left/right inventory and cooldowns separate. Existing local save schema unchanged. New room namespace requires all players to use this update.
+
+
+TUBBY v4.1.3 — Survival perks and arcade equipment polish
+11 source-supplied toy shells retain nonfunctional stylized geometry. Newly adapted surface colors were sampled from the supplied source material and texture palettes and composed into patterned arcade plastic panels, not raw original realistic textures. No bright support/front spheres, no visible beams. Per-model invisible front anchor. New procedural electronic game sounds and hit feedback; quiet variants remain silent. Virtual saw tagger has a toggle and cartoon buzz/animation. Sandbox and Survival use automatically recharging arcade energy; BR retains its prior energy pickups. Survival +25% tag power before optional perks, six free run-only perks (max five stacks per type), automatic first option if unselected at next wave, shorter normal Po and enemy spacing. Saves retained, versioned multiplayer room namespace changed so all players should update together.
+
+
+TUBBY v4.1.4 — Newborn variants and sound hotfix
+Bull Newborn and runner newborn — Astro destructor maker 3D model
+https://sketchfab.com/kellylhove12
+https://sketchfab.com/3d-models/bull-newborn-and-runner-newborn-9635067aab6c4bf6ac39124fcda499fa
+CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+Adaptation: retained rigged character shapes and original attribution; non-graphic matte colors, omitted separate sharp accessory, rounded mitten and simple cartoon face details; added procedural movement and fit to Survival. Runner unlocks wave 5, speed 1.75x regular newborn, base health 18 vs 28. Bull unlocks wave 13, base health 42 vs effective regular Po 34.5 before wave scaling, speed 1.9 vs newborn 3.35. Both replace a portion of regular newborns in existing wave size. Existing Dipsy rev93 audio reused for arcade saw tagger; prior electronic loop removed.
+
+
+4.1.5 changes: supplied newborn body/face UV textures restored, Bull hands preserved. Dark stain-like patches locally neutralized; padded rounded accessory replaces sharp original. Facility collision data baked from the already supplied map mesh; no new visual map or credits. Original author credit retained.
